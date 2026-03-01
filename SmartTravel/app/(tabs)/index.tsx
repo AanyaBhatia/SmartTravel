@@ -27,7 +27,7 @@ export default function SmartTravelIntegrated() {
     co2: "0.00", cal: "0", dist: "0.00", steps: "0", trees: "0.00", time: "0" 
   });
 
-  const GOOGLE_API_KEY = "AIzaSyDC0KfygegAikKmm0vP0Rt1SVZJCH4jn7k";
+  const GOOGLE_API_KEY = "ENTER_YOUR_GOOGLE_API_KEY";
 
   // --- 2. CORE LOGIC ---
   useEffect(() => {
